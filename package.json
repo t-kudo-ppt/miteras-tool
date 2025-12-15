@@ -1,0 +1,14 @@
+{
+  "name": "kintai-check",
+  "version": "1.0.0",
+  "description": "勤怠入力チェック Chrome拡張機能",
+  "scripts": {
+    "build": "tsc && copy src\\popup.html dist\\ && copy src\\popup.css dist\\",
+    "build:unix": "tsc && cp src/popup.html dist/ && cp src/popup.css dist/",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.260",
+    "typescript": "^5.3.3"
+  }
+}

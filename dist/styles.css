@@ -1,0 +1,70 @@
+/* 勤怠チェック通知スタイル */
+
+#kintai-check-notification {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 999999;
+  background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.kintai-check-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  color: white;
+  font-family: 'Hiragino Kaku Gothic ProN', 'メイリオ', Meiryo, sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.kintai-check-icon {
+  font-size: 20px;
+  margin-right: 10px;
+}
+
+.kintai-check-message {
+  flex: 1;
+  text-align: center;
+}
+
+.kintai-check-message small {
+  opacity: 0.9;
+  font-size: 12px;
+  margin-left: 8px;
+}
+
+.kintai-check-close {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 15px;
+  transition: background 0.2s ease;
+}
+
+.kintai-check-close:hover {
+  background: rgba(255, 255, 255, 0.35);
+}

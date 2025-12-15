@@ -1,0 +1,39 @@
+{
+    "manifest_version": 3,
+    "name": "勤怠入力チェック",
+    "version": "1.1.0",
+    "description": "勤怠が一定期間入力されていない場合に通知します",
+    "action": {
+        "default_popup": "dist/popup.html",
+        "default_title": "勤怠チェック設定"
+    },
+    "permissions": [
+        "storage"
+    ],
+    "host_permissions": [
+        "https://kintai.miteras.jp/*"
+    ],
+    "content_scripts": [
+        {
+            "matches": [
+                "https://kintai.miteras.jp/PXT_PTCS/work-condition*"
+            ],
+            "js": [
+                "dist/workCondition.js"
+            ],
+            "run_at": "document_idle"
+        },
+        {
+            "matches": [
+                "https://kintai.miteras.jp/PXT_PTCS/cico*"
+            ],
+            "js": [
+                "dist/cico.js"
+            ],
+            "css": [
+                "dist/styles.css"
+            ],
+            "run_at": "document_idle"
+        }
+    ]
+}

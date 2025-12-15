@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="popup-container">
+    <h1 class="popup-title">勤怠チェック設定</h1>
+
+    <div class="setting-row">
+      <label for="threshold">通知する未入力日数</label>
+      <div class="input-group">
+        <input type="number" id="threshold" min="1" max="31" value="3">
+        <span class="suffix">日以上</span>
+      </div>
+    </div>
+
+    <div class="setting-row">
+      <label>通知の表示形式</label>
+      <div class="radio-group">
+        <label class="radio-label">
+          <input type="radio" name="notifyType" value="banner" checked>
+          <span class="radio-text">バナー</span>
+        </label>
+        <label class="radio-label">
+          <input type="radio" name="notifyType" value="alert">
+          <span class="radio-text">アラート</span>
+        </label>
+      </div>
+    </div>
+
+    <button id="save" class="save-btn">保存</button>
+    <p id="status" class="status-message hidden">✓ 保存しました</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+
+</html>
